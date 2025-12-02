@@ -1,0 +1,11 @@
+[liyue@master liyue]$ source ~/.bashrc
+(base) [liyue@master liyue]$ conda --version
+conda 23.11.0
+conda create -n colabfold python=3.10 -y
+conda activate colabfold
+pip install 'colabfold[alphafold]'
+如果网络慢，换镜像：
+
+bash
+复制代码
+pip install -i https://pypi.tuna.tsinghua.edu.cn/simple 'colabfold[alphafold]'
